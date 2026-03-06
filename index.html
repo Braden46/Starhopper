@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Star Hopper</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="hud">
+      <div>
+        <h1>Star Hopper</h1>
+        <p>Bounce between platforms, dodge meteors, grab stars.</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><span>Score</span><strong id="score">0</strong></div>
+        <div class="stat"><span>Best</span><strong id="best">0</strong></div>
+        <div class="stat"><span>Lives</span><strong id="lives">3</strong></div>
+      </div>
+    </section>
+
+    <section class="game-shell">
+      <canvas id="game" width="900" height="560" aria-label="Star Hopper game canvas"></canvas>
+      <div class="overlay" id="overlay">
+        <div class="card">
+          <h2 id="overlay-title">Star Hopper</h2>
+          <p id="overlay-text">Use A/D or ←/→ to move. Land on platforms, collect glowing stars, and avoid meteors. Press Space to begin.</p>
+          <button id="start-btn">Start Game</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="controls">
+      <div>
+        <h3>Controls</h3>
+        <p>Move: A/D or Arrow Keys</p>
+        <p>Restart: R</p>
+      </div>
+      <div>
+        <h3>Mobile</h3>
+        <p>Tap left/right sides of the game area to steer.</p>
+      </div>
+      <div>
+        <h3>Goal</h3>
+        <p>Survive as long as possible and beat your high score.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
